@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  background: #111;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+}
+
+canvas {
+  background: #eee;
+  display: block;
+  margin: auto;
+}
